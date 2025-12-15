@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hope Foundation | SDG 1 No Poverty</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="logo">Hope Foundation</div>
+        <ul class="nav-links">
+            <li><a href="#home" class="active">Home</a></li>
+            <li><a href="#programs">Programs & Gallery</a></li>
+            <li><a href="#contact">Get Involved</a></li>
+        </ul>
+    </nav>
+
+    <section id="home">
+        <header class="hero">
+            <div class="hero-content">
+                <h1>Ending Poverty, Empowering Lives</h1>
+                <p>Join our mission to provide sustainable support and financial aid to those in need.</p>
+                <div class="hero-buttons">
+                    <a href="#donate" class="btn btn-primary">Donate Now</a>
+                    <a href="#contact" class="btn btn-secondary">Get Help</a>
+                </div>
+            </div>
+        </header>
+
+        <div id="donate" class="donation-section">
+            <div class="container">
+                <h2>Live Donation Tracker</h2>
+                <div class="tracker-card">
+                    <p>Goal: $50,000</p>
+                    <div class="progress-bar-bg">
+                        <div class="progress-bar-fill" style="width: 65%;">65%</div>
+                    </div>
+                    <p class="amount-raised">Raised: $32,500</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="news-section">
+            <div class="container">
+                <h2>Latest News</h2>
+                <div class="news-grid">
+                    <article class="news-card">
+                        <h3>Community Food Drive</h3>
+                        <p>Last week we distributed over 500 food packs to rural families.</p>
+                    </article>
+                    <article class="news-card">
+                        <h3>New Housing Project</h3>
+                        <p>Construction has begun on affordable housing units in Cyberjaya.</p>
+                    </article>
+                    <article class="news-card">
+                        <h3>Education Fund Launch</h3>
+                        <p>Scholarships are now available for students from low-income families.</p>
+                    </article>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="programs" class="programs-section">
+        <div class="page-header-plain">
+            <h2>Our Impact Gallery</h2>
+            <p>See our volunteers and programs in action.</p>
+        </div>
+
+        <div class="gallery-wrapper">
+            <div class="carousel-container">
+                <div class="carousel-slide">
+                    <img src="https://via.placeholder.com/800x400/2E8B57/ffffff?text=Image+5+Volunteers" id="lastClone" alt="">
+                    <img src="https://via.placeholder.com/800x400/2E8B57/ffffff?text=Image+1+Food+Bank" alt="Food Bank">
+                    <img src="https://via.placeholder.com/800x400/4682B4/ffffff?text=Image+2+Education" alt="Education">
+                    <img src="https://via.placeholder.com/800x400/2E8B57/ffffff?text=Image+3+Medical+Aid" alt="Medical Aid">
+                    <img src="https://via.placeholder.com/800x400/4682B4/ffffff?text=Image+4+Housing" alt="Housing">
+                    <img src="https://via.placeholder.com/800x400/2E8B57/ffffff?text=Image+5+Volunteers" alt="Volunteers">
+                    <img src="https://via.placeholder.com/800x400/2E8B57/ffffff?text=Image+1+Food+Bank" id="firstClone" alt="">
+                </div>
+                <button id="prevBtn">Prev</button>
+                <button id="nextBtn">Next</button>
+            </div>
+        </div>
+
+        <div class="container" style="margin-top: 40px; text-align: center;">
+            <h3>Core Programs</h3>
+            <ul style="list-style: none; margin-top: 20px;">
+                <li><strong>Food Security:</strong> Monthly ration distribution.</li>
+                <li><strong>Skill Development:</strong> Coding and craft workshops.</li>
+                <li><strong>Emergency Aid:</strong> Cash assistance for urgent needs.</li>
+            </ul>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="page-header-plain">
+            <h2>Join the Fight Against Poverty</h2>
+        </div>
+
+        <div class="forms-container">
+            <div class="form-box assistance-form">
+                <h3>Apply for Assistance</h3>
+                <form>
+                    <label>Full Name</label>
+                    <input type="text" placeholder="Your Name" required>
+                    
+                    <label>Household Income (Monthly)</label>
+                    <input type="number" placeholder="RM" required>
+                    
+                    <label>Reason for Application</label>
+                    <textarea rows="4" placeholder="Briefly explain your situation..."></textarea>
+                    
+                    <button type="submit" class="btn btn-primary">Submit Application</button>
+                </form>
+            </div>
+
+            <div class="form-box volunteer-form">
+                <h3>Become a Volunteer</h3>
+                <form>
+                    <label>Full Name</label>
+                    <input type="text" placeholder="Your Name" required>
+                    
+                    <label>Email Address</label>
+                    <input type="email" placeholder="email@example.com" required>
+                    
+                    <label>Skills / Interests</label>
+                    <select>
+                        <option>Teaching</option>
+                        <option>Logistics / Packing</option>
+                        <option>Fundraising</option>
+                        <option>Web Design</option>
+                    </select>
+                    
+                    <button type="submit" class="btn btn-secondary">Sign Up</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2025 Hope Foundation. Committed to SDG 1.</p>
+        <div class="social-links">
+            <a href="#">Facebook</a> | <a href="#">Twitter</a> | <a href="#">Instagram</a>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
